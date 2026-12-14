@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://ddragon.leagueoflegends.com; connect-src https://ddragon.leagueoflegends.com"
+  />
+  <title>롤 도우미</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>롤 도우미</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" role="tab" data-tab="check">픽 체크</button>
+      <button class="tab" role="tab" data-tab="edit">카운터 편집 <span class="count" id="rule-count">0</span></button>
+    </nav>
+    <div class="topbar-right">
+      <span class="client-status" id="client-status" title="롤 클라이언트 연결 상태">
+        <span class="dot"></span><span class="label">클라이언트 없음</span>
+      </span>
+      <label class="switch" title="창을 항상 다른 창 위에 표시">
+        <input type="checkbox" id="on-top" />
+        <span>항상 위</span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <!-- 픽 체크 -->
+    <section class="view active" id="view-check">
+      <div class="check-layout">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>상대 팀</h2>
+            <button class="link" id="clear-enemies">비우기</button>
+          </div>
+          <p class="hint" id="enemy-hint">상대 챔피언을 입력하세요. 챔프 선택 중이면 클라이언트에서 자동으로 채워집니다.</p>
+          <div class="enemy-slots" id="enemy-slots"></div>
+
+          <div class="panel-head mine-head">
+            <h2>내가 고른 챔프</h2>
+          </div>
+          <div id="my-slot"></div>
+          <div class="verdict" id="verdict"></div>
+        </div>
+
+        <div class="panel results-panel">
+          <div class="panel-head">
+            <h2>이번 판 픽 금지</h2>
+            <span class="muted" id="result-summary"></span>
+          </div>
+          <div id="results"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 카운터 편집 -->
+    <section class="view" id="view-edit">
+      <form class="panel rule-form" id="rule-form" autocomplete="off">
+        <div class="form-title" id="form-title">새 카운터</div>
+        <div class="form-row">
+          <div class="field">
+            <label>상대가 이 챔프면</label>
+            <div id="form-enemy"></div>
+          </div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="field">
+            <label>이 챔프는 픽 금지</label>
+            <div id="form-avoid"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field level-field">
+            <label>등급</label>
+            <div class="segmented" id="form-level">
+              <button type="button" data-level="never" class="on">절대 금지</button>
+              <button type="button" data-level="bad">비추천</button>
+            </div>
+          </div>
+          <div class="field grow">
+            <label for="form-reason">이유 (선택)</label>
+            <input id="form-reason" type="text" maxlength="200" placeholder="예: 궁극기 한 번에 진입이 다 끊김" />
+          </div>
+        </div>
+        <div class="form-actions">
+          <span class="form-error" id="form-error"></span>
+          <button type="button" class="btn ghost" id="form-cancel" hidden>취소</button>
+          <button type="submit" class="btn primary" id="form-submit">추가</button>
+        </div>
+      </form>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>내 카운터 목록</h2>
+          <div class="toolbar">
+            <input type="search" id="rule-filter" placeholder="챔프 이름으로 찾기" />
+            <button class="btn ghost" id="import-btn">가져오기</button>
+            <button class="btn ghost" id="export-btn">내보내기</button>
+          </div>
+        </div>
+        <div id="rule-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../shared/logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

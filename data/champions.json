@@ -1,0 +1,682 @@
+[
+ {
+  "key": "Aatrox",
+  "name": "아트록스"
+ },
+ {
+  "key": "Ahri",
+  "name": "아리"
+ },
+ {
+  "key": "Akali",
+  "name": "아칼리"
+ },
+ {
+  "key": "Akshan",
+  "name": "아크샨"
+ },
+ {
+  "key": "Alistar",
+  "name": "알리스타"
+ },
+ {
+  "key": "Ambessa",
+  "name": "암베사"
+ },
+ {
+  "key": "Amumu",
+  "name": "아무무"
+ },
+ {
+  "key": "Anivia",
+  "name": "애니비아"
+ },
+ {
+  "key": "Annie",
+  "name": "애니"
+ },
+ {
+  "key": "Aphelios",
+  "name": "아펠리오스"
+ },
+ {
+  "key": "Ashe",
+  "name": "애쉬"
+ },
+ {
+  "key": "AurelionSol",
+  "name": "아우렐리온 솔"
+ },
+ {
+  "key": "Aurora",
+  "name": "오로라"
+ },
+ {
+  "key": "Azir",
+  "name": "아지르"
+ },
+ {
+  "key": "Bard",
+  "name": "바드"
+ },
+ {
+  "key": "Belveth",
+  "name": "벨베스"
+ },
+ {
+  "key": "Blitzcrank",
+  "name": "블리츠크랭크"
+ },
+ {
+  "key": "Brand",
+  "name": "브랜드"
+ },
+ {
+  "key": "Braum",
+  "name": "브라움"
+ },
+ {
+  "key": "Briar",
+  "name": "브라이어"
+ },
+ {
+  "key": "Caitlyn",
+  "name": "케이틀린"
+ },
+ {
+  "key": "Camille",
+  "name": "카밀"
+ },
+ {
+  "key": "Cassiopeia",
+  "name": "카시오페아"
+ },
+ {
+  "key": "Chogath",
+  "name": "초가스"
+ },
+ {
+  "key": "Corki",
+  "name": "코르키"
+ },
+ {
+  "key": "Darius",
+  "name": "다리우스"
+ },
+ {
+  "key": "Diana",
+  "name": "다이애나"
+ },
+ {
+  "key": "DrMundo",
+  "name": "문도 박사"
+ },
+ {
+  "key": "Draven",
+  "name": "드레이븐"
+ },
+ {
+  "key": "Ekko",
+  "name": "에코"
+ },
+ {
+  "key": "Elise",
+  "name": "엘리스"
+ },
+ {
+  "key": "Evelynn",
+  "name": "이블린"
+ },
+ {
+  "key": "Ezreal",
+  "name": "이즈리얼"
+ },
+ {
+  "key": "Fiddlesticks",
+  "name": "피들스틱"
+ },
+ {
+  "key": "Fiora",
+  "name": "피오라"
+ },
+ {
+  "key": "Fizz",
+  "name": "피즈"
+ },
+ {
+  "key": "Galio",
+  "name": "갈리오"
+ },
+ {
+  "key": "Gangplank",
+  "name": "갱플랭크"
+ },
+ {
+  "key": "Garen",
+  "name": "가렌"
+ },
+ {
+  "key": "Gnar",
+  "name": "나르"
+ },
+ {
+  "key": "Gragas",
+  "name": "그라가스"
+ },
+ {
+  "key": "Graves",
+  "name": "그레이브즈"
+ },
+ {
+  "key": "Gwen",
+  "name": "그웬"
+ },
+ {
+  "key": "Hecarim",
+  "name": "헤카림"
+ },
+ {
+  "key": "Heimerdinger",
+  "name": "하이머딩거"
+ },
+ {
+  "key": "Hwei",
+  "name": "흐웨이"
+ },
+ {
+  "key": "Illaoi",
+  "name": "일라오이"
+ },
+ {
+  "key": "Irelia",
+  "name": "이렐리아"
+ },
+ {
+  "key": "Ivern",
+  "name": "아이번"
+ },
+ {
+  "key": "Janna",
+  "name": "잔나"
+ },
+ {
+  "key": "JarvanIV",
+  "name": "자르반 4세"
+ },
+ {
+  "key": "Jax",
+  "name": "잭스"
+ },
+ {
+  "key": "Jayce",
+  "name": "제이스"
+ },
+ {
+  "key": "Jhin",
+  "name": "진"
+ },
+ {
+  "key": "Jinx",
+  "name": "징크스"
+ },
+ {
+  "key": "KSante",
+  "name": "크산테"
+ },
+ {
+  "key": "Kaisa",
+  "name": "카이사"
+ },
+ {
+  "key": "Kalista",
+  "name": "칼리스타"
+ },
+ {
+  "key": "Karma",
+  "name": "카르마"
+ },
+ {
+  "key": "Karthus",
+  "name": "카서스"
+ },
+ {
+  "key": "Kassadin",
+  "name": "카사딘"
+ },
+ {
+  "key": "Katarina",
+  "name": "카타리나"
+ },
+ {
+  "key": "Kayle",
+  "name": "케일"
+ },
+ {
+  "key": "Kayn",
+  "name": "케인"
+ },
+ {
+  "key": "Kennen",
+  "name": "케넨"
+ },
+ {
+  "key": "Khazix",
+  "name": "카직스"
+ },
+ {
+  "key": "Kindred",
+  "name": "킨드레드"
+ },
+ {
+  "key": "Kled",
+  "name": "클레드"
+ },
+ {
+  "key": "KogMaw",
+  "name": "코그모"
+ },
+ {
+  "key": "Leblanc",
+  "name": "르블랑"
+ },
+ {
+  "key": "LeeSin",
+  "name": "리 신"
+ },
+ {
+  "key": "Leona",
+  "name": "레오나"
+ },
+ {
+  "key": "Lillia",
+  "name": "릴리아"
+ },
+ {
+  "key": "Lissandra",
+  "name": "리산드라"
+ },
+ {
+  "key": "Lucian",
+  "name": "루시안"
+ },
+ {
+  "key": "Lulu",
+  "name": "룰루"
+ },
+ {
+  "key": "Lux",
+  "name": "럭스"
+ },
+ {
+  "key": "Malphite",
+  "name": "말파이트"
+ },
+ {
+  "key": "Malzahar",
+  "name": "말자하"
+ },
+ {
+  "key": "Maokai",
+  "name": "마오카이"
+ },
+ {
+  "key": "MasterYi",
+  "name": "마스터 이"
+ },
+ {
+  "key": "Mel",
+  "name": "멜"
+ },
+ {
+  "key": "Milio",
+  "name": "밀리오"
+ },
+ {
+  "key": "MissFortune",
+  "name": "미스 포츈"
+ },
+ {
+  "key": "MonkeyKing",
+  "name": "오공"
+ },
+ {
+  "key": "Mordekaiser",
+  "name": "모데카이저"
+ },
+ {
+  "key": "Morgana",
+  "name": "모르가나"
+ },
+ {
+  "key": "Naafiri",
+  "name": "나피리"
+ },
+ {
+  "key": "Nami",
+  "name": "나미"
+ },
+ {
+  "key": "Nasus",
+  "name": "나서스"
+ },
+ {
+  "key": "Nautilus",
+  "name": "노틸러스"
+ },
+ {
+  "key": "Neeko",
+  "name": "니코"
+ },
+ {
+  "key": "Nidalee",
+  "name": "니달리"
+ },
+ {
+  "key": "Nilah",
+  "name": "닐라"
+ },
+ {
+  "key": "Nocturne",
+  "name": "녹턴"
+ },
+ {
+  "key": "Nunu",
+  "name": "누누와 윌럼프"
+ },
+ {
+  "key": "Olaf",
+  "name": "올라프"
+ },
+ {
+  "key": "Orianna",
+  "name": "오리아나"
+ },
+ {
+  "key": "Ornn",
+  "name": "오른"
+ },
+ {
+  "key": "Pantheon",
+  "name": "판테온"
+ },
+ {
+  "key": "Poppy",
+  "name": "뽀삐"
+ },
+ {
+  "key": "Pyke",
+  "name": "파이크"
+ },
+ {
+  "key": "Qiyana",
+  "name": "키아나"
+ },
+ {
+  "key": "Quinn",
+  "name": "퀸"
+ },
+ {
+  "key": "Rakan",
+  "name": "라칸"
+ },
+ {
+  "key": "Rammus",
+  "name": "람머스"
+ },
+ {
+  "key": "RekSai",
+  "name": "렉사이"
+ },
+ {
+  "key": "Rell",
+  "name": "렐"
+ },
+ {
+  "key": "Renata",
+  "name": "레나타 글라스크"
+ },
+ {
+  "key": "Renekton",
+  "name": "레넥톤"
+ },
+ {
+  "key": "Rengar",
+  "name": "렝가"
+ },
+ {
+  "key": "Riven",
+  "name": "리븐"
+ },
+ {
+  "key": "Rumble",
+  "name": "럼블"
+ },
+ {
+  "key": "Ryze",
+  "name": "라이즈"
+ },
+ {
+  "key": "Samira",
+  "name": "사미라"
+ },
+ {
+  "key": "Sejuani",
+  "name": "세주아니"
+ },
+ {
+  "key": "Senna",
+  "name": "세나"
+ },
+ {
+  "key": "Seraphine",
+  "name": "세라핀"
+ },
+ {
+  "key": "Sett",
+  "name": "세트"
+ },
+ {
+  "key": "Shaco",
+  "name": "샤코"
+ },
+ {
+  "key": "Shen",
+  "name": "쉔"
+ },
+ {
+  "key": "Shyvana",
+  "name": "쉬바나"
+ },
+ {
+  "key": "Singed",
+  "name": "신지드"
+ },
+ {
+  "key": "Sion",
+  "name": "사이온"
+ },
+ {
+  "key": "Sivir",
+  "name": "시비르"
+ },
+ {
+  "key": "Skarner",
+  "name": "스카너"
+ },
+ {
+  "key": "Smolder",
+  "name": "스몰더"
+ },
+ {
+  "key": "Sona",
+  "name": "소나"
+ },
+ {
+  "key": "Soraka",
+  "name": "소라카"
+ },
+ {
+  "key": "Swain",
+  "name": "스웨인"
+ },
+ {
+  "key": "Sylas",
+  "name": "사일러스"
+ },
+ {
+  "key": "Syndra",
+  "name": "신드라"
+ },
+ {
+  "key": "TahmKench",
+  "name": "탐 켄치"
+ },
+ {
+  "key": "Taliyah",
+  "name": "탈리야"
+ },
+ {
+  "key": "Talon",
+  "name": "탈론"
+ },
+ {
+  "key": "Taric",
+  "name": "타릭"
+ },
+ {
+  "key": "Teemo",
+  "name": "티모"
+ },
+ {
+  "key": "Thresh",
+  "name": "쓰레쉬"
+ },
+ {
+  "key": "Tristana",
+  "name": "트리스타나"
+ },
+ {
+  "key": "Trundle",
+  "name": "트런들"
+ },
+ {
+  "key": "Tryndamere",
+  "name": "트린다미어"
+ },
+ {
+  "key": "TwistedFate",
+  "name": "트위스티드 페이트"
+ },
+ {
+  "key": "Twitch",
+  "name": "트위치"
+ },
+ {
+  "key": "Udyr",
+  "name": "우디르"
+ },
+ {
+  "key": "Urgot",
+  "name": "우르곳"
+ },
+ {
+  "key": "Varus",
+  "name": "바루스"
+ },
+ {
+  "key": "Vayne",
+  "name": "베인"
+ },
+ {
+  "key": "Veigar",
+  "name": "베이가"
+ },
+ {
+  "key": "Velkoz",
+  "name": "벨코즈"
+ },
+ {
+  "key": "Vex",
+  "name": "벡스"
+ },
+ {
+  "key": "Vi",
+  "name": "바이"
+ },
+ {
+  "key": "Viego",
+  "name": "비에고"
+ },
+ {
+  "key": "Viktor",
+  "name": "빅토르"
+ },
+ {
+  "key": "Vladimir",
+  "name": "블라디미르"
+ },
+ {
+  "key": "Volibear",
+  "name": "볼리베어"
+ },
+ {
+  "key": "Warwick",
+  "name": "워윅"
+ },
+ {
+  "key": "Xayah",
+  "name": "자야"
+ },
+ {
+  "key": "Xerath",
+  "name": "제라스"
+ },
+ {
+  "key": "XinZhao",
+  "name": "신 짜오"
+ },
+ {
+  "key": "Yasuo",
+  "name": "야스오"
+ },
+ {
+  "key": "Yone",
+  "name": "요네"
+ },
+ {
+  "key": "Yorick",
+  "name": "요릭"
+ },
+ {
+  "key": "Yuumi",
+  "name": "유미"
+ },
+ {
+  "key": "Zac",
+  "name": "자크"
+ },
+ {
+  "key": "Zed",
+  "name": "제드"
+ },
+ {
+  "key": "Zeri",
+  "name": "제리"
+ },
+ {
+  "key": "Ziggs",
+  "name": "직스"
+ },
+ {
+  "key": "Zilean",
+  "name": "질리언"
+ },
+ {
+  "key": "Zoe",
+  "name": "조이"
+ },
+ {
+  "key": "Zyra",
+  "name": "자이라"
+ }
+]

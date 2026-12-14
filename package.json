@@ -1,0 +1,35 @@
+{
+  "name": "lol-helper",
+  "version": "0.1.0",
+  "description": "상대 챔피언을 보고 픽하면 안 되는 챔피언을 알려 주는 롤 데스크톱 도우미",
+  "main": "src/main/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.lolhelper.app",
+    "productName": "롤 도우미",
+    "files": [
+      "src/**/*",
+      "data/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
